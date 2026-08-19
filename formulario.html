@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="/enviar-datos" method="post">
+        <fieldset>
+           <legend>Los acuerdos de paz de 1992</legend>
+            <label for="nombre">Nombre completo:</label>
+            <input type="text" name="nombre" placeholder="Tu nombre" required><br><br>
+            <label for="apellido">Apellidos:</label>
+            <input type="text" name="Apellidos"  placeholder=" tus apellidos" required><br><br>  
+            <label for="Clave">Contraseña:</label>
+            <input type="password" name="clave" placeholder="Contraseña" required minlength="5" maxlength="10"><br><br>
+            <label for="buscar">Buscar información:</label>
+            <input type="search" name="buscar" placeholder="Buscar"><br><br>
+            <label for="Correo"> Correo electronico:</label>
+            <input type="email" name="correo" placeholder="usuario@correo.com"><br><br>"
+            <label for="telefono">Telefono:</label>
+            <input type="tel" name="telefono" placeholder="+503 7000-0000"><br><br>
+            <label for="edad">Edad:</label>
+            <input type="number" name="edad" min="10" max="20"><br><br>
+            <label for="volumen">Nivel interes:</label>
+            <input type="range" name="volumen" min="0" max="100" value="50"><br><br>
+            <label for="fecha">Fecha de nacimiento:</label>
+            <input type="date" name="fecha"><br><br>
+            <label for="hora">Hora:</label>
+            <input type="time" name="hora"><br><br>
+            <label for="mes">Mes favorito:</label>
+            <input type="month" name="mes"><br><br>
+            <label for="semana">Semana:</label>
+            <input type="week" name="semana"><br><br>
+            <label>¿Conocías los Acuerdos de Paz?</label><br>
+<input type="checkbox" name="conoce" value="Si"> Sí<br>
+<input type="checkbox" name="conoce" value="No"> No<br><br>
+<label>Sexo:</label><br>
+<input type="radio" name="sexo" value="M"> Masculino<br>
+<input type="radio" name="sexo" value="F"> Femenino<br><br>
+<label for="archivo">Sube una imagen:</label>
+<input type="file" name="archivo" accept="image/jpeg,image/png"><br><br>
+<label for="favorito">Color favorito:</label>
+<input type="color" name="favorito" value="#87CEEB"><br><br>
+<label>¿Qué aspecto te parece más importante?</label><br>
+<input type="checkbox" name="tema" value="Paz"> La paz<br>
+<input type="checkbox" name="tema" value="Democracia"> La democracia<br>
+<input type="checkbox" name="tema" value="Derechos"> Derechos humanos<br>
+<input type="checkbox" name="tema" value="PNC"> Policía Nacional Civil<br><br>
+<label for="pais">Pais:</label>
+<select name="pais">
+    <option value="sv">El Salvador</option>
+    <option value="gt">Guatemala</option>
+    <option value="hn">Honduras</option>
+    <option value="ni">Nicaragua</option>
+    <option value="cr">Costa Rica</option>
+</select>
+<br><br>
+<label for="comentarios">Opinión:</label><br>
+<textarea name="comentarios" rows="4" cols="50" placeholder="Escribe tu opinión sobre los Acuerdos de Paz de 1992"></textarea>
+<br><br>
+<input type="submit" value="Guardar cambios">
+<input type="reset" value="Limpiar formulario">
+</fieldset>
+</form>
+</body>
+</html>
